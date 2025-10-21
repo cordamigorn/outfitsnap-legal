@@ -35,9 +35,18 @@ Please read this Privacy Policy carefully. If you do not agree with the terms of
 - **Location Data:** Not collected.  
 - **Device Identifiers:** Not collected.  
 - **Contacts / Phone Numbers:** Not collected.  
-- **Browsing History:** Not collected.  
+- **Browsing History:** Not collected.
 
-### 2.3 Technical Information
+### 2.3 Face Data & Photos
+- OutfitSnap does not collect, analyze, or store any facial or biometric data.
+- Users may optionally upload photos to try on outfits virtually. Faces are not required in uploaded photos.
+- The app does not extract or analyze any facial landmarks, geometry, or biometric identifiers.
+- Uploaded photos are processed securely for the sole purpose of generating outfit combinations.
+- Photos are automatically deleted immediately after processing, and no copies are retained.
+- The generated outfit combinations (AI-generated results) may be stored in the user’s account and can be deleted at any time by the user.
+- No uploaded images or data derived from them are shared with third parties or used for training purposes.
+
+### 2.4 Technical Information
 We may automatically collect:  
 - App version and anonymized usage analytics  
 - Error logs and crash reports (through our monitoring service)  
