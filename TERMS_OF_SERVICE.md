@@ -14,12 +14,13 @@ If you do not agree, do not use the Service.
 
 ## 3. Eligibility
 You may use the Service only if:
+- You are at least 9 years old
 - You can form a binding agreement under applicable law
 - Your use is not prohibited by applicable law
 - You provide accurate account information
 - You are authorized to use any photos and content you upload
 
-If you are under the age required to validly use the Service in your jurisdiction, you may use the Service only with required parent or guardian permission.
+If you are under 18, you should use the Service only with parent or guardian permission where required by applicable law.
 
 ## 4. Accounts
 To use key features, you may need an account. You are responsible for:
