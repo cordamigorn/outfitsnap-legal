@@ -151,7 +151,7 @@ To make a privacy request, contact outfitsnap.app@gmail.com.
 Your information may be processed in countries other than your own, depending on where our providers operate. Where required, we rely on appropriate safeguards for cross-border transfers.
 
 ## 12. Children
-OutfitSnap is not intended for users who are too young to lawfully consent to data processing in their jurisdiction. If you believe a child provided personal data without appropriate permission, contact us and we will review the request.
+OutfitSnap is intended for users aged 9 and older. We do not knowingly allow children under 9 to create or use an account. If you believe a child under 9 has provided personal data through the app, contact us and we will review the request and take appropriate action.
 
 ## 13. Security
 We use reasonable technical and organizational measures intended to protect information, including authenticated access controls and encrypted transport where supported. No method of storage or transmission is completely secure, and we cannot guarantee absolute security.
